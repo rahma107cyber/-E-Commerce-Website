@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="E-Commerce Website portfolio demo">
+<title>E-Commerce Website | Portfolio Demo</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#">RE<span>.</span></a><nav><a href="#dashboard">Dashboard</a><a href="#workspace">Workspace</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">PORTFOLIO PROJECT · FRONT-END DEMO</p><h1>E-Commerce Website</h1><p>A simple storefront with product search and a shopping cart.</p></div><span class="hero-mark">▦</span></section>
+<section id="dashboard" class="stats" aria-label="Summary"></section>
+<section id="workspace" class="panel">
+<div class="panel-head"><div><p class="eyebrow">MANAGEMENT</p><h2 id="sectionTitle">Overview</h2></div><div class="actions"><input id="search" type="search" placeholder="Search..." aria-label="Search"><button id="addBtn" class="primary">+ Add new</button></div></div>
+<div id="content" class="content"></div>
+</section>
+<section id="about" class="about"><h2>About this project</h2><p>This responsive front-end demonstration is built with HTML, CSS, and JavaScript. It showcases interface design and interactive browser-side functionality. Data is stored locally in this browser; no server or database is connected.</p></section>
+<footer>Designed as a learning and portfolio project · HTML · CSS · JavaScript</footer>
+</main>
+<dialog id="editor"><form method="dialog" id="editForm"><div class="dialog-head"><h2 id="formTitle">Add item</h2><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="formFields" class="form-fields"></div><div class="dialog-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" id="saveBtn" value="default">Save</button></div></form></dialog>
+<script>window.PROJECT_DATA = {"title": "E-Commerce Website", "subtitle": "A simple storefront with product search and a shopping cart.", "kind": "shop", "items": [{"id": 1, "name": "Wireless Headphones", "category": "Electronics", "price": 1250, "emoji": "🎧"}, {"id": 2, "name": "Smart Watch", "category": "Electronics", "price": 1850, "emoji": "⌚"}, {"id": 3, "name": "Travel Backpack", "category": "Accessories", "price": 890, "emoji": "🎒"}, {"id": 4, "name": "Desk Lamp", "category": "Home", "price": 540, "emoji": "💡"}, {"id": 5, "name": "Notebook Set", "category": "Stationery", "price": 160, "emoji": "📓"}, {"id": 6, "name": "Water Bottle", "category": "Accessories", "price": 230, "emoji": "🧴"}], "fields": ["name", "category", "price"]};</script><script src="script.js"></script>
+</body></html>
